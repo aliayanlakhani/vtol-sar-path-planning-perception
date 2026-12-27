@@ -1,0 +1,5 @@
+Scenario,Flight_Type,Path_Length_m,Duration_s,Peak_Speed_mps,RMS_Tracking_Error_m,Max_Tracking_Error_m,Min_Obstacle_Clearance_m,Arrival_Offset_m,Diagnostic_Verdict
+multi_regime_corridor,Multi-Regime (Hover -> Trans -> Full Flight),1341.85776952339,94,25.9528869355523,1.00623402974611,3.17899806702741,2.1796210794548,0.0496404902139535,"WARN in Transition (3.18m droop), PASS in Hover & Full Flight"
+canyon_slalom,Single-Regime (Agile 3D Hover),68.4362867665258,26,4.8433204037787,0.30426845346678,0.577247057424385,2.24999839236627,0.158381227249044,"PASS (Tight multirotor tracking < 0.70m)"
+dense_minefield,Single-Regime (Agile 3D Hover),49.9693587419557,25,3.26472341132119,0.323509398556067,0.571309563344609,1.46891435953683,0.155486564919005,"PASS (Tight multirotor tracking < 0.70m)"
+vertical_window,Single-Regime (Agile 3D Hover),57.2558096438228,26,3.70517467527192,0.418036958290472,0.91443050166734,0.777498727854723,0.123279899779679,"PASS (Tight multirotor tracking < 0.70m)"

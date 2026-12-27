@@ -1,0 +1,2 @@
+seed 7 | live: 49.0 s, x1.04, clr 3.51/0.90
+REAL : arrival 808.07 m | min clearance -9.06 m buildings, 2.21 m moving | path err RMS 261.67 max 579.52 m
