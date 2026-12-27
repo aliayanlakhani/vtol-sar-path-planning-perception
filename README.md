@@ -3,7 +3,7 @@
 **Autonomous 3D path planning and target perception for an alpine search-and-rescue VTOL drone.**
 My work package in the TUM Software Lab 2026 *Virtual Development of Multi-Modal Locomotion Robots*, run with **MathWorks**. The team built a compound tilt-rotor VTOL in Simscape Multibody; I was responsible for **path planning** and **perception**.
 
-This repository contains only the files I wrote. The drone plant, aerodynamics libraries and the flight controller belong to my teammates and the course and are not included, so the Simulink models here need the team project to run end to end.
+Team repository: [andreas-apostolatos/Software-Lab-2026-Virtual-Development-of-Multi-Modal-Locomotion-Robots](https://github.com/andreas-apostolatos/Software-Lab-2026-Virtual-Development-of-Multi-Modal-Locomotion-Robots) (private, access on request). This repository contains only the files I wrote. The drone plant, aerodynamics libraries and the flight controller belong to my teammates and the course and are not included, so the Simulink models here need the team project to run end to end.
 
 <p><img src="docs/figures/pp_window_3d.png" width="100%"></p>
 
